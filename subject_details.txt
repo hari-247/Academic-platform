@@ -1,0 +1,24 @@
+Unit 1: Introduction to Computer Architecture
+- Topics: Instruction Set Architecture, Basic Computer Organization, CPU Design.
+- Course Outcome: Understand the fundamental building blocks of a computer.
+- Learning Outcome: Students will be able to describe the components of a CPU.
+
+Unit 2: Memory Systems
+- Topics: Cache Memory, Virtual Memory, RAM, ROM.
+- Course Outcome: Analyze memory hierarchy and its impact on performance.
+- Learning Outcome: Students will be able to calculate cache hit/miss ratios.
+
+Unit 3: I/O and Pipelining
+- Topics: Interrupts, DMA, Pipeline Stages, Hazards.
+- Course Outcome: Evaluate different I/O techniques and pipelining efficiency.
+- Learning Outcome: Students will be able to identify pipelining hazards.
+
+Unit 4: Parallel Processing
+- Topics: SIMD, MIMD, Multi-core Processors, GPU.
+- Course Outcome: Compare and contrast parallel architectures.
+- Learning Outcome: Students will be able to classify architectures according to Flynn's taxonomy.
+
+Unit 5: Advanced Topics
+- Topics: RISC vs CISC, ARM Architecture, Future Trends.
+- Course Outcome: Stay updated with modern architectural shifts.
+- Learning Outcome: Students will be able to explain the advantages of RISC design.

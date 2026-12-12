@@ -1,0 +1,1 @@
+# Academic platform backend package.

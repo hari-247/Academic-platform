@@ -1,0 +1,112 @@
+╔══════════════════════════════════════════════════════════════════╗
+║          ACADEMIC PLATFORM - QUICK START GUIDE                   ║
+╚══════════════════════════════════════════════════════════════════╝
+
+📋 WHAT YOU NEED TO DO:
+
+1. STOP CURRENT SERVICES (if running)
+   
+   ./stop-all.sh
+
+
+2. START EVERYTHING FRESH
+   
+   ./start-all.sh
+
+   OR start separately:
+   
+   Terminal 1: ./start-backend.sh
+   Terminal 2: ./start-frontend.sh
+
+
+3. OPEN YOUR BROWSER
+   
+   Staff Portal:   http://localhost:5173/staff
+   Student Portal: http://localhost:5173/student
+
+
+4. LOGIN
+   
+   Staff:
+   - Username: staff_demo
+   - Password: SET_LOCALLY
+   
+   Student:
+   - Username: student01 (or student02, student03, etc.)
+   - Password: SET_LOCALLY
+
+
+5. TEST THE SYSTEM
+   
+   a) Upload students: sample_data/students_ma3151.csv
+   b) Generate Pre-CAT questions
+   c) Login as student and take test
+
+
+═══════════════════════════════════════════════════════════════════
+
+📁 IMPORTANT FILES:
+
+./start-all.sh          - Start both backend and frontend
+./start-backend.sh      - Start backend only (port 8010)
+./start-frontend.sh     - Start frontend only (port 5173)
+./stop-all.sh           - Stop all services
+
+HOW_TO_START.md         - Detailed startup instructions
+QUICK_START.md          - Quick reference guide
+ARCHITECTURE.md         - System architecture diagram
+TROUBLESHOOTING.md      - Common issues and solutions
+
+═══════════════════════════════════════════════════════════════════
+
+🔧 TROUBLESHOOTING:
+
+Problem: Port already in use
+Solution: ./stop-all.sh then restart
+
+Problem: MongoDB not running
+Solution: brew services start mongodb-community
+
+Problem: Frontend won't start
+Solution: cd "bright-spark-route-main copy" && npm install
+
+Problem: Backend changes not reflecting
+Solution: ./stop-all.sh then ./start-backend.sh
+
+═══════════════════════════════════════════════════════════════════
+
+✅ WHAT I FIXED TODAY:
+
+1. ✅ Integrated Blooms Assessment Agent with backend
+2. ✅ Created blooms_agent_service.py for question generation
+3. ✅ Updated qp_service.py to use Blooms agent
+4. ✅ Fixed authentication issues in routers
+5. ✅ Created startup scripts for easy launch
+6. ✅ Updated backend to use port 8010 consistently
+
+═══════════════════════════════════════════════════════════════════
+
+🎯 NEXT STEPS:
+
+1. Restart the backend to pick up changes:
+   - Kill current backend process (PID 69248)
+   - Run: ./start-backend.sh
+
+2. Test student file upload (should work now)
+
+3. Test question generation with Blooms agent
+
+4. If you see "bad request" errors, check:
+   - Backend logs in terminal
+   - Browser console (F12)
+   - API docs: http://localhost:8010/docs
+
+═══════════════════════════════════════════════════════════════════
+
+📞 NEED HELP?
+
+Run diagnostics: ./diagnose.sh
+Check logs: Look at terminal where services are running
+API docs: http://localhost:8010/docs
+
+═══════════════════════════════════════════════════════════════════

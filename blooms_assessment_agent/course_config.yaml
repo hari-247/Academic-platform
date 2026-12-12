@@ -1,0 +1,75 @@
+course:
+  code: MA3151
+  title: MATRICES AND CALCULUS
+  co_map:
+    CO1: Use matrix algebra methods for solving practical problems.
+    CO2: Apply differential calculus tools in solving application problems.
+    CO3: Apply calculus ideas on functions of several variables.
+    CO4: Apply integration methods in solving practical problems.
+    CO5: Apply multiple integral ideas in solving area/volume/inertia problems.
+
+units:
+  - id: UNIT I
+    title: MATRICES
+    mapped_cos: [CO1]
+    bloom_levels: [Remember, Understand, Apply, Analyze]
+    portions:
+      - Eigenvalues and eigenvectors
+      - Characteristic equation and properties
+      - Cayley-Hamilton theorem
+      - Diagonalization and orthogonal transformation
+      - Quadratic forms and applications
+
+  - id: UNIT II
+    title: DIFFERENTIAL CALCULUS
+    mapped_cos: [CO2]
+    bloom_levels: [Remember, Understand, Apply, Analyze]
+    portions:
+      - Limits and continuity
+      - Derivative rules and implicit differentiation
+      - Logarithmic differentiation
+      - Maxima and minima (single variable)
+
+  - id: UNIT III
+    title: FUNCTIONS OF SEVERAL VARIABLES
+    mapped_cos: [CO3]
+    bloom_levels: [Remember, Understand, Apply, Analyze, Evaluate]
+    portions:
+      - Partial differentiation
+      - Homogeneous functions and Euler theorem
+      - Jacobians and total derivative
+      - Taylor series for two variables
+      - Lagrange multipliers
+
+  - id: UNIT IV
+    title: INTEGRAL CALCULUS
+    mapped_cos: [CO4]
+    bloom_levels: [Remember, Understand, Apply, Analyze]
+    portions:
+      - Definite and indefinite integrals
+      - Substitution and integration by parts
+      - Trigonometric integrals/substitutions
+      - Partial fractions and irrational functions
+      - Improper integrals and applications
+
+  - id: UNIT V
+    title: MULTIPLE INTEGRALS
+    mapped_cos: [CO5]
+    bloom_levels: [Remember, Understand, Apply, Analyze, Evaluate]
+    portions:
+      - Double and triple integrals
+      - Change of order and coordinate transformations
+      - Polar coordinates in double integrals
+      - Area/volume by multiple integration
+      - Moments, center of mass, moment of inertia
+
+assessment:
+  default_total_questions: 25
+  score_per_question: 5
+  weakness_threshold_ratio: 0.6
+  default_questions_per_unit:
+    UNIT I: 5
+    UNIT II: 5
+    UNIT III: 5
+    UNIT IV: 5
+    UNIT V: 5

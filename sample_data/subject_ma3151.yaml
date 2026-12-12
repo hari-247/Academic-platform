@@ -1,0 +1,51 @@
+code: MA3151
+ title: Matrices and Calculus
+ units:
+   - name: UNIT 1
+     title: Matrices
+     portions:
+       - Eigenvalues and Eigenvectors of a real matrix
+       - Cayley-Hamilton Theorem
+       - Diagonalization via orthogonal transformation
+       - Applications: Quadratic forms, elastic membranes
+   - name: UNIT 2
+     title: Differential Calculus
+     portions:
+       - Function representation, limits, and continuity
+       - Differentiation rules (sum, product, chain, implicit)
+       - Logarithmic differentiation and applications
+       - Maxima and minima of single-variable functions
+   - name: UNIT 3
+     title: Functions of Several Variables
+     portions:
+       - Partial differentiation and Euler's theorem
+       - Total derivative, Jacobians, and implicit functions
+       - Taylor series for functions of two variables
+       - Applications: Maxima/minima via Lagrange multipliers
+   - name: UNIT 4
+     title: Integral Calculus
+     portions:
+       - Definite and indefinite integrals
+       - Substitution rule and techniques (parts, trigonometric)
+       - Integration of rational and irrational functions
+       - Applications: Hydrostatic force, pressure, centers of mass
+   - name: UNIT 5
+     title: Multiple Integrals
+     portions:
+       - Double/triple integrals and polar coordinates
+       - Change of order of integration
+       - Volumes, plane areas, and moments of inertia
+       - Applications: Moments, centers of mass of solids
+ co_map:
+   CO1: Use matrix algebra to solve practical problems.
+   CO2: Apply differential calculus tools in application problems.
+   CO3: Deploy differential calculus ideas in multi-variable contexts.
+   CO4: Use integration techniques for practical problem solving.
+   CO5: Apply multiple integral ideas in area/volume evaluation.
+ bloom_distribution:
+   Remembering: 5
+   Understanding: 8
+   Applying: 6
+   Analyzing: 4
+   Evaluating: 2
+   Creating: 0

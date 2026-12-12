@@ -1,0 +1,20 @@
+# Local secrets and databases
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+sample_data/students*.csv
+
+# Local tooling and generated output
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+coverage/
+.playwright/
+.DS_Store
